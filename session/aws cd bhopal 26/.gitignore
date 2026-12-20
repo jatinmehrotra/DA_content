@@ -1,0 +1,12 @@
+# Slides (keep the deck out of the public repo)
+*.pptx
+~$*
+
+# Python virtual environment and cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store

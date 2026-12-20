@@ -1,0 +1,4 @@
+strands-agents[a2a]
+boto3
+botocore[crt]
+pypdf

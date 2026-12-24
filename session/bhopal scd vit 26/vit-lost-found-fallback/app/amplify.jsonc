@@ -1,0 +1,12 @@
+// Easy Mode config. Manual Mode (EC2) ignores this file.
+{
+  "name": "vit-lost-found-fallback",
+  "deploy": {
+    "install": "npm install",
+    // Runs the same Express server.js: /api/* goes to the server, everything else is served from public/ by the CDN
+    "build": "npx @aws-amplifygen3/adapter-nodejs build --entrypoint server.js --route /api --static-dir public",
+    "output_directory": ".amplify"
+  },
+  // Managed PostgreSQL. migrations/ is applied on every deploy.
+  "backend": {}
+}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VIT Bhopal Lost &amp; Found</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <div>
+      <h1>🔎 VIT Bhopal Lost &amp; Found</h1>
+      <p class="sub">Found something on campus? Post it. Lost something? Check here.</p>
+    </div>
+    <span id="mode" class="badge">Connecting…</span>
+  </header>
+
+  <!-- Big-screen only: open /?screen -->
+  <section id="stage" class="stage-only">
+    <img id="qr" alt="Scan to open the app" />
+    <div>
+      <p class="scan">Scan to post an item 📱</p>
+      <p id="url" class="url"></p>
+      <p><span id="count">0</span> items posted</p>
+    </div>
+  </section>
+
+  <section id="post" class="phone-only">
+    <h2>I found something</h2>
+    <form id="form">
+      <label class="photo">
+        <input id="photo" name="photo" type="file" accept="image/*" capture="environment" />
+        <span id="photoLabel">📷 Take a photo</span>
+      </label>
+      <img id="preview" alt="" hidden />
+      <input name="title" placeholder="What is it? (e.g. Blue water bottle)" maxlength="80" required />
+      <input name="location" placeholder="Where? (e.g. AB1 2nd floor)" maxlength="80" required />
+      <input name="postedBy" placeholder="Your first name (optional)" maxlength="40" />
+      <button id="submit" type="submit">Post it</button>
+      <p id="msg" class="msg" role="status"></p>
+    </form>
+  </section>
+
+  <section>
+    <h2 class="phone-only">Recently found</h2>
+    <div id="items" class="grid"></div>
+  </section>
+
+  <script src="/app.js"></script>
+</body>
+</html>
